@@ -1,4 +1,9 @@
 {
+  "andover-15-times-farm-rd": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/andover-15-times-farm-rd/"
+  },
   "bristol-323-terryville-ave": {
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
@@ -9,10 +14,20 @@
     "published_ts": "2026-11-21T13:52:42-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/bristol-80-colony-st/"
   },
+  "coventry-50-stonehouse-rd": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/coventry-50-stonehouse-rd/"
+  },
   "cromwell-62-woodland-dr": {
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/cromwell-62-woodland-dr/"
+  },
+  "deep-river-15-maritone-ln": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/deep-river-15-maritone-ln/"
   },
   "east-hampton-64-highland-ter": {
     "published": "2026-11-21",
@@ -59,6 +74,16 @@
     "published_ts": "2026-11-21T13:52:42-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/hartford-38-belden-st-floor-2/"
   },
+  "madison-1735-durham-rd": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/madison-1735-durham-rd/"
+  },
+  "middlefield-34-fowler-development": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/middlefield-34-fowler-development/"
+  },
   "new-britain-130-smith-st": {
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
@@ -93,6 +118,21 @@
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/south-windsor-204-mill-pond-dr/"
+  },
+  "south-windsor-702-strong-rd": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/south-windsor-702-strong-rd/"
+  },
+  "stafford-springs-1-school-st": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/stafford-springs-1-school-st/"
+  },
+  "westbrook-46-school-hill-ln": {
+    "published": "2026-12-01",
+    "published_ts": "2026-12-01T06:02:21-05:00",
+    "url": "https://melissakiehl.github.io/listing-sites/fsbo/westbrook-46-school-hill-ln/"
   },
   "windsor-25-strawberry-hl": {
     "published": "2026-11-21",
