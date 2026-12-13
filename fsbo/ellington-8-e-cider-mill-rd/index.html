@@ -18,6 +18,9 @@
 @font-face{font-family:"Jura";font-style:normal;font-weight:300 500;font-display:swap;src:url("fonts/jura.woff2") format("woff2");}
 :root{
   --p01:url("photos/01.jpg");
+  --p07:url("photos/07.jpg");
+  --p03:url("photos/03.jpg");
+  --p04:url("photos/04.jpg");
   --mist:#EBEEF1;
   --stone:#EFEEEA;
   --greige:#D1CCC6;
@@ -58,7 +61,7 @@ h1,h2,h3,p{margin:0}
 .mover-slide{position:absolute;inset:-10%;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease-in-out;will-change:opacity,transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .mover-slide.is-active{opacity:1;z-index:1}
 .mover-slide.is-leaving{opacity:0;z-index:0}
-.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)}
+.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)} .p07{background-image:var(--p07)} .p03{background-image:var(--p03)} .p04{background-image:var(--p04)}
 .bleed .mover-slide{animation:kb-loop-a 9s ease-in-out infinite alternate}
 .split.slate .mover-slide{animation:kb-loop-b 10s ease-in-out infinite alternate}
 .split.greige .mover-slide{animation:kb-loop-c 8s ease-in-out infinite alternate}
@@ -168,19 +171,34 @@ h1,h2,h3,p{margin:0}
     <p class="line reveal"><span class="soft">A 2,206 square foot home</span> on nearly an acre, with a two-story barn and a greenhouse addition.</p>
   </section>
 
+  <div class="bleed" role="img" aria-label="The greenhouse addition attached to the house">
+    <div class="mover" data-mover="bleed" aria-hidden="true">
+        <div class="mover-slide p07 is-active" data-photo="07"></div>
+    </div>
+  </div>
 
-  <section class="split slate text-only" aria-label="Why this house">
+  <section class="split slate" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 19 a7 7 0 0 1 14 0"/><path d="M3 19 H29"/></svg></div>
       <h2 class="reveal">Room for hobbies.</h2>
       <p class="reveal">A two-story barn is ready for a workshop, hobbies, equipment, or extra storage, and a full greenhouse addition is attached to the house. The two-car garage has a full walk-up storage area above it.</p>
     </div>
+    <div class="photo" role="img" aria-label="The kitchen, with granite countertops and a center island">
+      <div class="mover" data-mover="reason-1" aria-hidden="true">
+        <div class="mover-slide p03 is-active" data-photo="03"></div>
+      </div>
+    </div>
   </section>
-  <section class="split greige flip text-only" aria-label="Why this house">
+  <section class="split greige flip" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 14 L16 5 L27 14"/><rect x="5" y="14" width="22" height="13"/><path d="M5 21.5 H27"/><path d="M27 27 H31"/></svg></div>
       <h2 class="reveal">A kitchen and big-ticket items done.</h2>
       <p class="reveal">The kitchen features new granite countertops, a large island, stainless steel appliances, a propane gas cooktop, and a wall oven. The interior has been freshly painted and the wood floors newly refinished. The listing says the roof is two years old and the boiler was replaced five years ago.</p>
+    </div>
+    <div class="photo" role="img" aria-label="The kitchen and dining area">
+      <div class="mover" data-mover="reason-2" aria-hidden="true">
+        <div class="mover-slide p04 is-active" data-photo="04"></div>
+      </div>
     </div>
   </section>
   <section class="split teal text-only" aria-label="Why this house">

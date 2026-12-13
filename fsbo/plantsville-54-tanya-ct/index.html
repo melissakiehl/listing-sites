@@ -18,6 +18,9 @@
 @font-face{font-family:"Jura";font-style:normal;font-weight:300 500;font-display:swap;src:url("fonts/jura.woff2") format("woff2");}
 :root{
   --p01:url("photos/01.jpg");
+  --p06:url("photos/06.jpg");
+  --p02:url("photos/02.jpg");
+  --p05:url("photos/05.jpg");
   --mist:#EBEEF1;
   --stone:#EFEEEA;
   --greige:#D1CCC6;
@@ -58,7 +61,7 @@ h1,h2,h3,p{margin:0}
 .mover-slide{position:absolute;inset:-10%;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease-in-out;will-change:opacity,transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .mover-slide.is-active{opacity:1;z-index:1}
 .mover-slide.is-leaving{opacity:0;z-index:0}
-.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)}
+.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)} .p06{background-image:var(--p06)} .p02{background-image:var(--p02)} .p05{background-image:var(--p05)}
 .bleed .mover-slide{animation:kb-loop-a 9s ease-in-out infinite alternate}
 .split.slate .mover-slide{animation:kb-loop-b 10s ease-in-out infinite alternate}
 .split.greige .mover-slide{animation:kb-loop-c 8s ease-in-out infinite alternate}
@@ -168,19 +171,34 @@ h1,h2,h3,p{margin:0}
     <p class="line reveal"><span class="soft">A raised ranch</span> on three-quarters of an acre at the end of a cul-de-sac.</p>
   </section>
 
+  <div class="bleed" role="img" aria-label="The deck off the kitchen, surrounded by trees">
+    <div class="mover" data-mover="bleed" aria-hidden="true">
+        <div class="mover-slide p06 is-active" data-photo="06"></div>
+    </div>
+  </div>
 
-  <section class="split slate text-only" aria-label="Why this house">
+  <section class="split slate" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 19 a7 7 0 0 1 14 0"/><path d="M3 19 H29"/></svg></div>
       <h2 class="reveal">Room to grow.</h2>
       <p class="reveal">3 bedrooms with full closets, a primary bedroom with an en-suite shower, hardwood floors on the main level, and cathedral ceilings in the main living area. The dry basement is partly finished, with a toilet in place and washer and dryer hookups, so it could become more living space, an office, or a family room.</p>
     </div>
+    <div class="photo" role="img" aria-label="The living room, with a sofa and windows">
+      <div class="mover" data-mover="reason-1" aria-hidden="true">
+        <div class="mover-slide p02 is-active" data-photo="02"></div>
+      </div>
+    </div>
   </section>
-  <section class="split greige flip text-only" aria-label="Why this house">
+  <section class="split greige flip" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 14 L16 5 L27 14"/><rect x="5" y="14" width="22" height="13"/><path d="M5 21.5 H27"/><path d="M27 27 H31"/></svg></div>
       <h2 class="reveal">Outside and updated systems.</h2>
       <p class="reveal">A large deck off the kitchen, 0.74 acres of mostly level land at the end of a cul-de-sac, and a 2-car built-in garage with a workbench area. The listing notes a furnace from December 2024 and a chimney re-pointed in 2024.</p>
+    </div>
+    <div class="photo" role="img" aria-label="The kitchen, with wood cabinets">
+      <div class="mover" data-mover="reason-2" aria-hidden="true">
+        <div class="mover-slide p05 is-active" data-photo="05"></div>
+      </div>
     </div>
   </section>
   <section class="split teal text-only" aria-label="Why this house">

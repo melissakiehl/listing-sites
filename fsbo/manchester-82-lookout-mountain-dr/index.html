@@ -18,6 +18,9 @@
 @font-face{font-family:"Jura";font-style:normal;font-weight:300 500;font-display:swap;src:url("fonts/jura.woff2") format("woff2");}
 :root{
   --p01:url("photos/01.jpg");
+  --p03:url("photos/03.jpg");
+  --p04:url("photos/04.jpg");
+  --p06:url("photos/06.jpg");
   --mist:#EBEEF1;
   --stone:#EFEEEA;
   --greige:#D1CCC6;
@@ -58,7 +61,7 @@ h1,h2,h3,p{margin:0}
 .mover-slide{position:absolute;inset:-10%;background-size:cover;background-position:center;opacity:0;transition:opacity 1s ease-in-out;will-change:opacity,transform;-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .mover-slide.is-active{opacity:1;z-index:1}
 .mover-slide.is-leaving{opacity:0;z-index:0}
-.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)}
+.p06{background-image:var(--p06)} .p34{background-image:var(--p34)} .p32{background-image:var(--p32)} .p25{background-image:var(--p25)} .p01{background-image:var(--p01)} .p03{background-image:var(--p03)} .p04{background-image:var(--p04)} .p06{background-image:var(--p06)}
 .bleed .mover-slide{animation:kb-loop-a 9s ease-in-out infinite alternate}
 .split.slate .mover-slide{animation:kb-loop-b 10s ease-in-out infinite alternate}
 .split.greige .mover-slide{animation:kb-loop-c 8s ease-in-out infinite alternate}
@@ -168,19 +171,34 @@ h1,h2,h3,p{margin:0}
     <p class="line reveal"><span class="soft">A 1985 custom-built Cape</span> on half an acre, with a sunroom and a first-floor primary suite.</p>
   </section>
 
+  <div class="bleed" role="img" aria-label="The sunroom">
+    <div class="mover" data-mover="bleed" aria-hidden="true">
+        <div class="mover-slide p03 is-active" data-photo="03"></div>
+    </div>
+  </div>
 
-  <section class="split slate text-only" aria-label="Why this house">
+  <section class="split slate" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 19 a7 7 0 0 1 14 0"/><path d="M3 19 H29"/></svg></div>
       <h2 class="reveal">Room to live.</h2>
       <p class="reveal">2,584 square feet with 3 bedrooms and 3 baths, including a first-floor primary bedroom with an ensuite bath. A 10x23 sunroom opens off the first-floor rooms, with a 1,660 square foot basement and a 400 square foot walk-in attic for storage.</p>
     </div>
+    <div class="photo" role="img" aria-label="The living room">
+      <div class="mover" data-mover="reason-1" aria-hidden="true">
+        <div class="mover-slide p04 is-active" data-photo="04"></div>
+      </div>
+    </div>
   </section>
-  <section class="split greige flip text-only" aria-label="Why this house">
+  <section class="split greige flip" aria-label="Why this house">
     <div class="panel">
       <div class="icon reveal" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 14 L16 5 L27 14"/><rect x="5" y="14" width="22" height="13"/><path d="M5 21.5 H27"/><path d="M27 27 H31"/></svg></div>
       <h2 class="reveal">Efficient year-round.</h2>
       <p class="reveal">The owner notes a Bosch natural gas boiler installed in 2017 with yearly maintenance, and five Fujitsu mini-splits installed in 2023 for cooling, with very efficient utility costs.</p>
+    </div>
+    <div class="photo" role="img" aria-label="The kitchen, with a center island">
+      <div class="mover" data-mover="reason-2" aria-hidden="true">
+        <div class="mover-slide p06 is-active" data-photo="06"></div>
+      </div>
     </div>
   </section>
   <section class="split teal text-only" aria-label="Why this house">
