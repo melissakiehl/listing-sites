@@ -102,6 +102,7 @@
   "hartford-38-belden-st-floor-2": {
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
+    "removed": "2026-12-25",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/hartford-38-belden-st-floor-2/"
   },
   "longmeadow-57-ridge-rd": {
@@ -214,6 +215,7 @@
   "windsor-25-strawberry-hl": {
     "published": "2026-11-21",
     "published_ts": "2026-11-21T13:52:42-05:00",
+    "removed": "2026-12-25",
     "url": "https://melissakiehl.github.io/listing-sites/fsbo/windsor-25-strawberry-hl/"
   }
 }
