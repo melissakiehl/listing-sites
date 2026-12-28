@@ -118,6 +118,9 @@
   "34-eastview-drive-windsor": {
     "published": "2026-11-28",
     "published_ts": "2026-11-28T08:00:02-05:00",
+    "removed": "2026-12-28",
+    "removed_reason": "30 days since processed.json send date 2026-11-28",
+    "removed_ts": "2026-12-28T06:12:11-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/34-eastview-drive-windsor/"
   },
   "37-ballymeade-lane-unit-37-windsor": {
