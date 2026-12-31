@@ -43,6 +43,9 @@
   "13-midian-avenue-windsor": {
     "published": "2026-12-01",
     "published_ts": "2026-12-01T07:02:03-05:00",
+    "removed": "2026-12-31",
+    "removed_reason": "30 days since published.json date 2026-12-01",
+    "removed_ts": "2026-12-31T06:39:56-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/13-midian-avenue-windsor/"
   },
   "13-mill-road-essex": {
@@ -58,6 +61,9 @@
   "15-blueberry-lane-burlington": {
     "published": "2026-12-01",
     "published_ts": "2026-12-01T06:42:45-05:00",
+    "removed": "2026-12-31",
+    "removed_reason": "30 days since published.json date 2026-12-01",
+    "removed_ts": "2026-12-31T06:39:56-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/15-blueberry-lane-burlington/"
   },
   "1653-main-street-south-windsor": {
@@ -83,6 +89,9 @@
   "21-parson-road-somers": {
     "published": "2026-12-01",
     "published_ts": "2026-12-01T07:01:59-05:00",
+    "removed": "2026-12-31",
+    "removed_reason": "30 days since published.json date 2026-12-01",
+    "removed_ts": "2026-12-31T06:39:56-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/21-parson-road-somers/"
   },
   "235-e-river-drive-unit-1501-east-hartford": {
@@ -229,6 +238,9 @@
   "preview-spoke-wheel-15-blueberry": {
     "published": "2026-12-01",
     "published_ts": "2026-12-01T18:22:42-05:00",
+    "removed": "2026-12-31",
+    "removed_reason": "30 days since published.json date 2026-12-01",
+    "removed_ts": "2026-12-31T06:39:56-05:00",
     "url": "https://melissakiehl.github.io/listing-sites/preview-spoke-wheel-15-blueberry/"
   }
 }
